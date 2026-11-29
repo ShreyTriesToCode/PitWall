@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-11-29T03:47:36.471382+00:00",
+  "generated_at": "2026-11-29T13:30:54.547308+00:00",
   "calendar": [
     {
       "id": "2026:1:race",
@@ -1763,7 +1763,7 @@
     ],
     "source": {
       "url": "https://api.jolpi.ca/ergast/f1/2026/last/results/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:26.901091+00:00",
+      "retrieved_at": "2026-11-29T13:30:45.234408+00:00",
       "status": "AVAILABLE",
       "sha256": "ca59a10b79369b9a12082453764a6bbd7dd74e79e913557c1c06555c4b9d5655"
     }
@@ -5244,585 +5244,6 @@
       ]
     },
     {
-      "prediction_id": "07a4b098c679262905d26889acdece6850ec7bf75466d1123dc86ffacd28821c",
-      "race_id": "2026:15:race",
-      "event": {
-        "id": "2026:15:race",
-        "season": 2026,
-        "round": 15,
-        "name": "Azerbaijan Grand Prix",
-        "circuit": "Baku City Circuit",
-        "location": "Baku",
-        "date": "2026-09-26",
-        "start_at": "2026-09-26T11:00:00+00:00",
-        "sessions": [
-          {
-            "name": "Practice 1",
-            "start_at": "2026-09-24T08:30:00+00:00",
-            "date": "2026-09-24"
-          },
-          {
-            "name": "Practice 2",
-            "start_at": "2026-09-24T12:00:00+00:00",
-            "date": "2026-09-24"
-          },
-          {
-            "name": "Practice 3",
-            "start_at": "2026-09-25T08:30:00+00:00",
-            "date": "2026-09-25"
-          },
-          {
-            "name": "Qualifying",
-            "start_at": "2026-09-25T12:00:00+00:00",
-            "date": "2026-09-25"
-          },
-          {
-            "name": "Race",
-            "start_at": "2026-09-26T11:00:00+00:00",
-            "date": "2026-09-26"
-          }
-        ],
-        "source_url": "https://api.jolpi.ca/ergast/f1/2026/15/races/"
-      },
-      "season": 2026,
-      "round": 15,
-      "target_type": "race",
-      "model_version": "qualifying-order-v1",
-      "feature_version": "qualifying-position-v1",
-      "generated_at": "2026-09-26T10:58:15.783851+00:00",
-      "data_cutoff": "2026-09-26T10:58:15.778280+00:00",
-      "training_data_cutoff": null,
-      "input_hash": "0ae37bca44c4d573c93ca86d790de77990389b7c97f4a3073ed43d914e7eb234",
-      "sources": [
-        {
-          "url": "https://api.jolpi.ca/ergast/f1/2026/races/?limit=100",
-          "retrieved_at": "2026-09-26T10:58:14.082111+00:00",
-          "status": "AVAILABLE",
-          "sha256": "378bd15ca9e2c3655c1aa768042491cdae0284df26d7cb3ea3fd9c958c9003ee"
-        },
-        {
-          "url": "https://api.jolpi.ca/ergast/f1/2026/last/results/?limit=100",
-          "retrieved_at": "2026-09-26T10:58:14.755374+00:00",
-          "status": "AVAILABLE",
-          "sha256": "4f3c04b2b577e611468dd8b14f7a57fce8259855623579c8538d14dfbb237c14"
-        },
-        {
-          "url": "https://api.jolpi.ca/ergast/f1/2026/15/qualifying/?limit=100",
-          "retrieved_at": "2026-09-26T10:58:15.778280+00:00",
-          "status": "AVAILABLE",
-          "sha256": "5a1779855fb85c170ff3a75b1e4978f2eca53fd89f0e65b8835db2a876a0d241"
-        }
-      ],
-      "inputs": {
-        "qualifying": [
-          {
-            "driver_id": "russell",
-            "name": "George Russell",
-            "team": "Mercedes",
-            "position": 1,
-            "status": null,
-            "points": null,
-            "q1": "1:43.615",
-            "q2": "1:43.462",
-            "q3": "1:42.526"
-          },
-          {
-            "driver_id": "leclerc",
-            "name": "Charles Leclerc",
-            "team": "Ferrari",
-            "position": 2,
-            "status": null,
-            "points": null,
-            "q1": "1:44.360",
-            "q2": "1:43.780",
-            "q3": "1:43.363"
-          },
-          {
-            "driver_id": "piastri",
-            "name": "Oscar Piastri",
-            "team": "McLaren",
-            "position": 3,
-            "status": null,
-            "points": null,
-            "q1": "1:45.014",
-            "q2": "1:43.814",
-            "q3": "1:43.364"
-          },
-          {
-            "driver_id": "hadjar",
-            "name": "Isack Hadjar",
-            "team": "Red Bull",
-            "position": 4,
-            "status": null,
-            "points": null,
-            "q1": "1:44.161",
-            "q2": "1:43.880",
-            "q3": "1:43.500"
-          },
-          {
-            "driver_id": "norris",
-            "name": "Lando Norris",
-            "team": "McLaren",
-            "position": 5,
-            "status": null,
-            "points": null,
-            "q1": "1:44.571",
-            "q2": "1:44.020",
-            "q3": "1:43.672"
-          },
-          {
-            "driver_id": "hamilton",
-            "name": "Lewis Hamilton",
-            "team": "Ferrari",
-            "position": 6,
-            "status": null,
-            "points": null,
-            "q1": "1:44.260",
-            "q2": "1:44.037",
-            "q3": "1:43.858"
-          },
-          {
-            "driver_id": "gasly",
-            "name": "Pierre Gasly",
-            "team": "Alpine F1 Team",
-            "position": 7,
-            "status": null,
-            "points": null,
-            "q1": "1:44.489",
-            "q2": "1:44.106",
-            "q3": "1:44.047"
-          },
-          {
-            "driver_id": "max_verstappen",
-            "name": "Max Verstappen",
-            "team": "Red Bull",
-            "position": 8,
-            "status": null,
-            "points": null,
-            "q1": "1:44.041",
-            "q2": "1:43.706",
-            "q3": "1:44.081"
-          },
-          {
-            "driver_id": "sainz",
-            "name": "Carlos Sainz",
-            "team": "Williams",
-            "position": 9,
-            "status": null,
-            "points": null,
-            "q1": "1:45.104",
-            "q2": "1:44.629",
-            "q3": "1:44.566"
-          },
-          {
-            "driver_id": "colapinto",
-            "name": "Franco Colapinto",
-            "team": "Alpine F1 Team",
-            "position": 10,
-            "status": null,
-            "points": null,
-            "q1": "1:45.106",
-            "q2": "1:44.683",
-            "q3": "1:44.963"
-          },
-          {
-            "driver_id": "bearman",
-            "name": "Oliver Bearman",
-            "team": "Haas F1 Team",
-            "position": 11,
-            "status": null,
-            "points": null,
-            "q1": "1:45.228",
-            "q2": "1:44.775",
-            "q3": null
-          },
-          {
-            "driver_id": "lawson",
-            "name": "Liam Lawson",
-            "team": "RB F1 Team",
-            "position": 12,
-            "status": null,
-            "points": null,
-            "q1": "1:45.535",
-            "q2": "1:44.860",
-            "q3": null
-          },
-          {
-            "driver_id": "albon",
-            "name": "Alexander Albon",
-            "team": "Williams",
-            "position": 13,
-            "status": null,
-            "points": null,
-            "q1": "1:45.031",
-            "q2": "1:45.001",
-            "q3": null
-          },
-          {
-            "driver_id": "ocon",
-            "name": "Esteban Ocon",
-            "team": "Haas F1 Team",
-            "position": 14,
-            "status": null,
-            "points": null,
-            "q1": "1:45.039",
-            "q2": "1:45.016",
-            "q3": null
-          },
-          {
-            "driver_id": "arvid_lindblad",
-            "name": "Arvid Lindblad",
-            "team": "RB F1 Team",
-            "position": 15,
-            "status": null,
-            "points": null,
-            "q1": "1:45.381",
-            "q2": "1:45.106",
-            "q3": null
-          },
-          {
-            "driver_id": "antonelli",
-            "name": "Andrea Kimi Antonelli",
-            "team": "Mercedes",
-            "position": 16,
-            "status": null,
-            "points": null,
-            "q1": "1:45.504",
-            "q2": "",
-            "q3": null
-          },
-          {
-            "driver_id": "bortoleto",
-            "name": "Gabriel Bortoleto",
-            "team": "Audi",
-            "position": 17,
-            "status": null,
-            "points": null,
-            "q1": "1:45.799",
-            "q2": null,
-            "q3": null
-          },
-          {
-            "driver_id": "hulkenberg",
-            "name": "Nico Hülkenberg",
-            "team": "Audi",
-            "position": 18,
-            "status": null,
-            "points": null,
-            "q1": "1:45.920",
-            "q2": null,
-            "q3": null
-          },
-          {
-            "driver_id": "alonso",
-            "name": "Fernando Alonso",
-            "team": "Aston Martin",
-            "position": 19,
-            "status": null,
-            "points": null,
-            "q1": "1:46.593",
-            "q2": null,
-            "q3": null
-          },
-          {
-            "driver_id": "perez",
-            "name": "Sergio Pérez",
-            "team": "Cadillac F1 Team",
-            "position": 20,
-            "status": null,
-            "points": null,
-            "q1": "1:46.658",
-            "q2": null,
-            "q3": null
-          },
-          {
-            "driver_id": "stroll",
-            "name": "Lance Stroll",
-            "team": "Aston Martin",
-            "position": 21,
-            "status": null,
-            "points": null,
-            "q1": "1:47.337",
-            "q2": null,
-            "q3": null
-          },
-          {
-            "driver_id": "bottas",
-            "name": "Valtteri Bottas",
-            "team": "Cadillac F1 Team",
-            "position": 22,
-            "status": null,
-            "points": null,
-            "q1": "1:48.290",
-            "q2": null,
-            "q3": null
-          }
-        ]
-      },
-      "objective": "final_classification_rank",
-      "stage": "post_qualifying",
-      "full_grid": [
-        {
-          "driver_id": "russell",
-          "name": "George Russell",
-          "team": "Mercedes",
-          "qualifying_position": 1,
-          "ranking_score": 1,
-          "rank": 1
-        },
-        {
-          "driver_id": "leclerc",
-          "name": "Charles Leclerc",
-          "team": "Ferrari",
-          "qualifying_position": 2,
-          "ranking_score": 2,
-          "rank": 2
-        },
-        {
-          "driver_id": "piastri",
-          "name": "Oscar Piastri",
-          "team": "McLaren",
-          "qualifying_position": 3,
-          "ranking_score": 3,
-          "rank": 3
-        },
-        {
-          "driver_id": "hadjar",
-          "name": "Isack Hadjar",
-          "team": "Red Bull",
-          "qualifying_position": 4,
-          "ranking_score": 4,
-          "rank": 4
-        },
-        {
-          "driver_id": "norris",
-          "name": "Lando Norris",
-          "team": "McLaren",
-          "qualifying_position": 5,
-          "ranking_score": 5,
-          "rank": 5
-        },
-        {
-          "driver_id": "hamilton",
-          "name": "Lewis Hamilton",
-          "team": "Ferrari",
-          "qualifying_position": 6,
-          "ranking_score": 6,
-          "rank": 6
-        },
-        {
-          "driver_id": "gasly",
-          "name": "Pierre Gasly",
-          "team": "Alpine F1 Team",
-          "qualifying_position": 7,
-          "ranking_score": 7,
-          "rank": 7
-        },
-        {
-          "driver_id": "max_verstappen",
-          "name": "Max Verstappen",
-          "team": "Red Bull",
-          "qualifying_position": 8,
-          "ranking_score": 8,
-          "rank": 8
-        },
-        {
-          "driver_id": "sainz",
-          "name": "Carlos Sainz",
-          "team": "Williams",
-          "qualifying_position": 9,
-          "ranking_score": 9,
-          "rank": 9
-        },
-        {
-          "driver_id": "colapinto",
-          "name": "Franco Colapinto",
-          "team": "Alpine F1 Team",
-          "qualifying_position": 10,
-          "ranking_score": 10,
-          "rank": 10
-        },
-        {
-          "driver_id": "bearman",
-          "name": "Oliver Bearman",
-          "team": "Haas F1 Team",
-          "qualifying_position": 11,
-          "ranking_score": 11,
-          "rank": 11
-        },
-        {
-          "driver_id": "lawson",
-          "name": "Liam Lawson",
-          "team": "RB F1 Team",
-          "qualifying_position": 12,
-          "ranking_score": 12,
-          "rank": 12
-        },
-        {
-          "driver_id": "albon",
-          "name": "Alexander Albon",
-          "team": "Williams",
-          "qualifying_position": 13,
-          "ranking_score": 13,
-          "rank": 13
-        },
-        {
-          "driver_id": "ocon",
-          "name": "Esteban Ocon",
-          "team": "Haas F1 Team",
-          "qualifying_position": 14,
-          "ranking_score": 14,
-          "rank": 14
-        },
-        {
-          "driver_id": "arvid_lindblad",
-          "name": "Arvid Lindblad",
-          "team": "RB F1 Team",
-          "qualifying_position": 15,
-          "ranking_score": 15,
-          "rank": 15
-        },
-        {
-          "driver_id": "antonelli",
-          "name": "Andrea Kimi Antonelli",
-          "team": "Mercedes",
-          "qualifying_position": 16,
-          "ranking_score": 16,
-          "rank": 16
-        },
-        {
-          "driver_id": "bortoleto",
-          "name": "Gabriel Bortoleto",
-          "team": "Audi",
-          "qualifying_position": 17,
-          "ranking_score": 17,
-          "rank": 17
-        },
-        {
-          "driver_id": "hulkenberg",
-          "name": "Nico Hülkenberg",
-          "team": "Audi",
-          "qualifying_position": 18,
-          "ranking_score": 18,
-          "rank": 18
-        },
-        {
-          "driver_id": "alonso",
-          "name": "Fernando Alonso",
-          "team": "Aston Martin",
-          "qualifying_position": 19,
-          "ranking_score": 19,
-          "rank": 19
-        },
-        {
-          "driver_id": "perez",
-          "name": "Sergio Pérez",
-          "team": "Cadillac F1 Team",
-          "qualifying_position": 20,
-          "ranking_score": 20,
-          "rank": 20
-        },
-        {
-          "driver_id": "stroll",
-          "name": "Lance Stroll",
-          "team": "Aston Martin",
-          "qualifying_position": 21,
-          "ranking_score": 21,
-          "rank": 21
-        },
-        {
-          "driver_id": "bottas",
-          "name": "Valtteri Bottas",
-          "team": "Cadillac F1 Team",
-          "qualifying_position": 22,
-          "ranking_score": 22,
-          "rank": 22
-        }
-      ],
-      "top10": [
-        {
-          "driver_id": "russell",
-          "name": "George Russell",
-          "team": "Mercedes",
-          "qualifying_position": 1,
-          "ranking_score": 1,
-          "rank": 1
-        },
-        {
-          "driver_id": "leclerc",
-          "name": "Charles Leclerc",
-          "team": "Ferrari",
-          "qualifying_position": 2,
-          "ranking_score": 2,
-          "rank": 2
-        },
-        {
-          "driver_id": "piastri",
-          "name": "Oscar Piastri",
-          "team": "McLaren",
-          "qualifying_position": 3,
-          "ranking_score": 3,
-          "rank": 3
-        },
-        {
-          "driver_id": "hadjar",
-          "name": "Isack Hadjar",
-          "team": "Red Bull",
-          "qualifying_position": 4,
-          "ranking_score": 4,
-          "rank": 4
-        },
-        {
-          "driver_id": "norris",
-          "name": "Lando Norris",
-          "team": "McLaren",
-          "qualifying_position": 5,
-          "ranking_score": 5,
-          "rank": 5
-        },
-        {
-          "driver_id": "hamilton",
-          "name": "Lewis Hamilton",
-          "team": "Ferrari",
-          "qualifying_position": 6,
-          "ranking_score": 6,
-          "rank": 6
-        },
-        {
-          "driver_id": "gasly",
-          "name": "Pierre Gasly",
-          "team": "Alpine F1 Team",
-          "qualifying_position": 7,
-          "ranking_score": 7,
-          "rank": 7
-        },
-        {
-          "driver_id": "max_verstappen",
-          "name": "Max Verstappen",
-          "team": "Red Bull",
-          "qualifying_position": 8,
-          "ranking_score": 8,
-          "rank": 8
-        },
-        {
-          "driver_id": "sainz",
-          "name": "Carlos Sainz",
-          "team": "Williams",
-          "qualifying_position": 9,
-          "ranking_score": 9,
-          "rank": 9
-        },
-        {
-          "driver_id": "colapinto",
-          "name": "Franco Colapinto",
-          "team": "Alpine F1 Team",
-          "qualifying_position": 10,
-          "ranking_score": 10,
-          "rank": 10
-        }
-      ]
-    },
-    {
       "prediction_id": "785e0d20ba9968650a66b5b7c3ab60e7108115d28eff6506a136ed63854a0332",
       "race_id": "2026:22:race",
       "event": {
@@ -6395,6 +5816,585 @@
           "driver_id": "lawson",
           "name": "Liam Lawson",
           "team": "RB F1 Team",
+          "qualifying_position": 10,
+          "ranking_score": 10,
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "prediction_id": "07a4b098c679262905d26889acdece6850ec7bf75466d1123dc86ffacd28821c",
+      "race_id": "2026:15:race",
+      "event": {
+        "id": "2026:15:race",
+        "season": 2026,
+        "round": 15,
+        "name": "Azerbaijan Grand Prix",
+        "circuit": "Baku City Circuit",
+        "location": "Baku",
+        "date": "2026-09-26",
+        "start_at": "2026-09-26T11:00:00+00:00",
+        "sessions": [
+          {
+            "name": "Practice 1",
+            "start_at": "2026-09-24T08:30:00+00:00",
+            "date": "2026-09-24"
+          },
+          {
+            "name": "Practice 2",
+            "start_at": "2026-09-24T12:00:00+00:00",
+            "date": "2026-09-24"
+          },
+          {
+            "name": "Practice 3",
+            "start_at": "2026-09-25T08:30:00+00:00",
+            "date": "2026-09-25"
+          },
+          {
+            "name": "Qualifying",
+            "start_at": "2026-09-25T12:00:00+00:00",
+            "date": "2026-09-25"
+          },
+          {
+            "name": "Race",
+            "start_at": "2026-09-26T11:00:00+00:00",
+            "date": "2026-09-26"
+          }
+        ],
+        "source_url": "https://api.jolpi.ca/ergast/f1/2026/15/races/"
+      },
+      "season": 2026,
+      "round": 15,
+      "target_type": "race",
+      "model_version": "qualifying-order-v1",
+      "feature_version": "qualifying-position-v1",
+      "generated_at": "2026-09-26T10:58:15.783851+00:00",
+      "data_cutoff": "2026-09-26T10:58:15.778280+00:00",
+      "training_data_cutoff": null,
+      "input_hash": "0ae37bca44c4d573c93ca86d790de77990389b7c97f4a3073ed43d914e7eb234",
+      "sources": [
+        {
+          "url": "https://api.jolpi.ca/ergast/f1/2026/races/?limit=100",
+          "retrieved_at": "2026-09-26T10:58:14.082111+00:00",
+          "status": "AVAILABLE",
+          "sha256": "378bd15ca9e2c3655c1aa768042491cdae0284df26d7cb3ea3fd9c958c9003ee"
+        },
+        {
+          "url": "https://api.jolpi.ca/ergast/f1/2026/last/results/?limit=100",
+          "retrieved_at": "2026-09-26T10:58:14.755374+00:00",
+          "status": "AVAILABLE",
+          "sha256": "4f3c04b2b577e611468dd8b14f7a57fce8259855623579c8538d14dfbb237c14"
+        },
+        {
+          "url": "https://api.jolpi.ca/ergast/f1/2026/15/qualifying/?limit=100",
+          "retrieved_at": "2026-09-26T10:58:15.778280+00:00",
+          "status": "AVAILABLE",
+          "sha256": "5a1779855fb85c170ff3a75b1e4978f2eca53fd89f0e65b8835db2a876a0d241"
+        }
+      ],
+      "inputs": {
+        "qualifying": [
+          {
+            "driver_id": "russell",
+            "name": "George Russell",
+            "team": "Mercedes",
+            "position": 1,
+            "status": null,
+            "points": null,
+            "q1": "1:43.615",
+            "q2": "1:43.462",
+            "q3": "1:42.526"
+          },
+          {
+            "driver_id": "leclerc",
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "position": 2,
+            "status": null,
+            "points": null,
+            "q1": "1:44.360",
+            "q2": "1:43.780",
+            "q3": "1:43.363"
+          },
+          {
+            "driver_id": "piastri",
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "position": 3,
+            "status": null,
+            "points": null,
+            "q1": "1:45.014",
+            "q2": "1:43.814",
+            "q3": "1:43.364"
+          },
+          {
+            "driver_id": "hadjar",
+            "name": "Isack Hadjar",
+            "team": "Red Bull",
+            "position": 4,
+            "status": null,
+            "points": null,
+            "q1": "1:44.161",
+            "q2": "1:43.880",
+            "q3": "1:43.500"
+          },
+          {
+            "driver_id": "norris",
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "position": 5,
+            "status": null,
+            "points": null,
+            "q1": "1:44.571",
+            "q2": "1:44.020",
+            "q3": "1:43.672"
+          },
+          {
+            "driver_id": "hamilton",
+            "name": "Lewis Hamilton",
+            "team": "Ferrari",
+            "position": 6,
+            "status": null,
+            "points": null,
+            "q1": "1:44.260",
+            "q2": "1:44.037",
+            "q3": "1:43.858"
+          },
+          {
+            "driver_id": "gasly",
+            "name": "Pierre Gasly",
+            "team": "Alpine F1 Team",
+            "position": 7,
+            "status": null,
+            "points": null,
+            "q1": "1:44.489",
+            "q2": "1:44.106",
+            "q3": "1:44.047"
+          },
+          {
+            "driver_id": "max_verstappen",
+            "name": "Max Verstappen",
+            "team": "Red Bull",
+            "position": 8,
+            "status": null,
+            "points": null,
+            "q1": "1:44.041",
+            "q2": "1:43.706",
+            "q3": "1:44.081"
+          },
+          {
+            "driver_id": "sainz",
+            "name": "Carlos Sainz",
+            "team": "Williams",
+            "position": 9,
+            "status": null,
+            "points": null,
+            "q1": "1:45.104",
+            "q2": "1:44.629",
+            "q3": "1:44.566"
+          },
+          {
+            "driver_id": "colapinto",
+            "name": "Franco Colapinto",
+            "team": "Alpine F1 Team",
+            "position": 10,
+            "status": null,
+            "points": null,
+            "q1": "1:45.106",
+            "q2": "1:44.683",
+            "q3": "1:44.963"
+          },
+          {
+            "driver_id": "bearman",
+            "name": "Oliver Bearman",
+            "team": "Haas F1 Team",
+            "position": 11,
+            "status": null,
+            "points": null,
+            "q1": "1:45.228",
+            "q2": "1:44.775",
+            "q3": null
+          },
+          {
+            "driver_id": "lawson",
+            "name": "Liam Lawson",
+            "team": "RB F1 Team",
+            "position": 12,
+            "status": null,
+            "points": null,
+            "q1": "1:45.535",
+            "q2": "1:44.860",
+            "q3": null
+          },
+          {
+            "driver_id": "albon",
+            "name": "Alexander Albon",
+            "team": "Williams",
+            "position": 13,
+            "status": null,
+            "points": null,
+            "q1": "1:45.031",
+            "q2": "1:45.001",
+            "q3": null
+          },
+          {
+            "driver_id": "ocon",
+            "name": "Esteban Ocon",
+            "team": "Haas F1 Team",
+            "position": 14,
+            "status": null,
+            "points": null,
+            "q1": "1:45.039",
+            "q2": "1:45.016",
+            "q3": null
+          },
+          {
+            "driver_id": "arvid_lindblad",
+            "name": "Arvid Lindblad",
+            "team": "RB F1 Team",
+            "position": 15,
+            "status": null,
+            "points": null,
+            "q1": "1:45.381",
+            "q2": "1:45.106",
+            "q3": null
+          },
+          {
+            "driver_id": "antonelli",
+            "name": "Andrea Kimi Antonelli",
+            "team": "Mercedes",
+            "position": 16,
+            "status": null,
+            "points": null,
+            "q1": "1:45.504",
+            "q2": "",
+            "q3": null
+          },
+          {
+            "driver_id": "bortoleto",
+            "name": "Gabriel Bortoleto",
+            "team": "Audi",
+            "position": 17,
+            "status": null,
+            "points": null,
+            "q1": "1:45.799",
+            "q2": null,
+            "q3": null
+          },
+          {
+            "driver_id": "hulkenberg",
+            "name": "Nico Hülkenberg",
+            "team": "Audi",
+            "position": 18,
+            "status": null,
+            "points": null,
+            "q1": "1:45.920",
+            "q2": null,
+            "q3": null
+          },
+          {
+            "driver_id": "alonso",
+            "name": "Fernando Alonso",
+            "team": "Aston Martin",
+            "position": 19,
+            "status": null,
+            "points": null,
+            "q1": "1:46.593",
+            "q2": null,
+            "q3": null
+          },
+          {
+            "driver_id": "perez",
+            "name": "Sergio Pérez",
+            "team": "Cadillac F1 Team",
+            "position": 20,
+            "status": null,
+            "points": null,
+            "q1": "1:46.658",
+            "q2": null,
+            "q3": null
+          },
+          {
+            "driver_id": "stroll",
+            "name": "Lance Stroll",
+            "team": "Aston Martin",
+            "position": 21,
+            "status": null,
+            "points": null,
+            "q1": "1:47.337",
+            "q2": null,
+            "q3": null
+          },
+          {
+            "driver_id": "bottas",
+            "name": "Valtteri Bottas",
+            "team": "Cadillac F1 Team",
+            "position": 22,
+            "status": null,
+            "points": null,
+            "q1": "1:48.290",
+            "q2": null,
+            "q3": null
+          }
+        ]
+      },
+      "objective": "final_classification_rank",
+      "stage": "post_qualifying",
+      "full_grid": [
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "team": "Mercedes",
+          "qualifying_position": 1,
+          "ranking_score": 1,
+          "rank": 1
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "team": "Ferrari",
+          "qualifying_position": 2,
+          "ranking_score": 2,
+          "rank": 2
+        },
+        {
+          "driver_id": "piastri",
+          "name": "Oscar Piastri",
+          "team": "McLaren",
+          "qualifying_position": 3,
+          "ranking_score": 3,
+          "rank": 3
+        },
+        {
+          "driver_id": "hadjar",
+          "name": "Isack Hadjar",
+          "team": "Red Bull",
+          "qualifying_position": 4,
+          "ranking_score": 4,
+          "rank": 4
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "team": "McLaren",
+          "qualifying_position": 5,
+          "ranking_score": 5,
+          "rank": 5
+        },
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "team": "Ferrari",
+          "qualifying_position": 6,
+          "ranking_score": 6,
+          "rank": 6
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "team": "Alpine F1 Team",
+          "qualifying_position": 7,
+          "ranking_score": 7,
+          "rank": 7
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "team": "Red Bull",
+          "qualifying_position": 8,
+          "ranking_score": 8,
+          "rank": 8
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "team": "Williams",
+          "qualifying_position": 9,
+          "ranking_score": 9,
+          "rank": 9
+        },
+        {
+          "driver_id": "colapinto",
+          "name": "Franco Colapinto",
+          "team": "Alpine F1 Team",
+          "qualifying_position": 10,
+          "ranking_score": 10,
+          "rank": 10
+        },
+        {
+          "driver_id": "bearman",
+          "name": "Oliver Bearman",
+          "team": "Haas F1 Team",
+          "qualifying_position": 11,
+          "ranking_score": 11,
+          "rank": 11
+        },
+        {
+          "driver_id": "lawson",
+          "name": "Liam Lawson",
+          "team": "RB F1 Team",
+          "qualifying_position": 12,
+          "ranking_score": 12,
+          "rank": 12
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "team": "Williams",
+          "qualifying_position": 13,
+          "ranking_score": 13,
+          "rank": 13
+        },
+        {
+          "driver_id": "ocon",
+          "name": "Esteban Ocon",
+          "team": "Haas F1 Team",
+          "qualifying_position": 14,
+          "ranking_score": 14,
+          "rank": 14
+        },
+        {
+          "driver_id": "arvid_lindblad",
+          "name": "Arvid Lindblad",
+          "team": "RB F1 Team",
+          "qualifying_position": 15,
+          "ranking_score": 15,
+          "rank": 15
+        },
+        {
+          "driver_id": "antonelli",
+          "name": "Andrea Kimi Antonelli",
+          "team": "Mercedes",
+          "qualifying_position": 16,
+          "ranking_score": 16,
+          "rank": 16
+        },
+        {
+          "driver_id": "bortoleto",
+          "name": "Gabriel Bortoleto",
+          "team": "Audi",
+          "qualifying_position": 17,
+          "ranking_score": 17,
+          "rank": 17
+        },
+        {
+          "driver_id": "hulkenberg",
+          "name": "Nico Hülkenberg",
+          "team": "Audi",
+          "qualifying_position": 18,
+          "ranking_score": 18,
+          "rank": 18
+        },
+        {
+          "driver_id": "alonso",
+          "name": "Fernando Alonso",
+          "team": "Aston Martin",
+          "qualifying_position": 19,
+          "ranking_score": 19,
+          "rank": 19
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "team": "Cadillac F1 Team",
+          "qualifying_position": 20,
+          "ranking_score": 20,
+          "rank": 20
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "team": "Aston Martin",
+          "qualifying_position": 21,
+          "ranking_score": 21,
+          "rank": 21
+        },
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
+          "qualifying_position": 22,
+          "ranking_score": 22,
+          "rank": 22
+        }
+      ],
+      "top10": [
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "team": "Mercedes",
+          "qualifying_position": 1,
+          "ranking_score": 1,
+          "rank": 1
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "team": "Ferrari",
+          "qualifying_position": 2,
+          "ranking_score": 2,
+          "rank": 2
+        },
+        {
+          "driver_id": "piastri",
+          "name": "Oscar Piastri",
+          "team": "McLaren",
+          "qualifying_position": 3,
+          "ranking_score": 3,
+          "rank": 3
+        },
+        {
+          "driver_id": "hadjar",
+          "name": "Isack Hadjar",
+          "team": "Red Bull",
+          "qualifying_position": 4,
+          "ranking_score": 4,
+          "rank": 4
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "team": "McLaren",
+          "qualifying_position": 5,
+          "ranking_score": 5,
+          "rank": 5
+        },
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "team": "Ferrari",
+          "qualifying_position": 6,
+          "ranking_score": 6,
+          "rank": 6
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "team": "Alpine F1 Team",
+          "qualifying_position": 7,
+          "ranking_score": 7,
+          "rank": 7
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "team": "Red Bull",
+          "qualifying_position": 8,
+          "ranking_score": 8,
+          "rank": 8
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "team": "Williams",
+          "qualifying_position": 9,
+          "ranking_score": 9,
+          "rank": 9
+        },
+        {
+          "driver_id": "colapinto",
+          "name": "Franco Colapinto",
+          "team": "Alpine F1 Team",
           "qualifying_position": 10,
           "ranking_score": 10,
           "rank": 10
@@ -11661,121 +11661,121 @@
   "sources": [
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/races/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:26.356064+00:00",
+      "retrieved_at": "2026-11-29T13:30:45.082961+00:00",
       "status": "AVAILABLE",
       "sha256": "378bd15ca9e2c3655c1aa768042491cdae0284df26d7cb3ea3fd9c958c9003ee"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/last/results/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:26.901091+00:00",
+      "retrieved_at": "2026-11-29T13:30:45.234408+00:00",
       "status": "AVAILABLE",
       "sha256": "ca59a10b79369b9a12082453764a6bbd7dd74e79e913557c1c06555c4b9d5655"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/22/qualifying/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:27.253529+00:00",
+      "retrieved_at": "2026-11-29T13:30:45.575184+00:00",
       "status": "AVAILABLE",
       "sha256": "ca8f763953febbdf314d513fac6c4f8d3ecdeb028dcbdf62ae91cf4661b05c1c"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/18/results/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:27.652083+00:00",
+      "retrieved_at": "2026-11-29T13:30:45.894768+00:00",
       "status": "AVAILABLE",
       "sha256": "45fa2248ed1795b041e24ab8190257776758cc8acffe8436736e7fa4b0a28353"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/20/results/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:28.013056+00:00",
+      "retrieved_at": "2026-11-29T13:30:46.255856+00:00",
       "status": "AVAILABLE",
       "sha256": "72cd6b31b9dae9954a7953a983795e51cce0643c7fabfe00d9e784863c604cea"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/16/results/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:28.403347+00:00",
+      "retrieved_at": "2026-11-29T13:30:46.611307+00:00",
       "status": "AVAILABLE",
       "sha256": "ae226e6239df3455db0c8d6f809192cb859fe51ed29dea9927df83671abd8052"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/19/results/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:28.829443+00:00",
+      "retrieved_at": "2026-11-29T13:30:46.931910+00:00",
       "status": "AVAILABLE",
       "sha256": "e667dd407e36f1fe1b8c963ff968490efa25f0d73c1d6eb2c04dcd26f217b031"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/17/results/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:29.218670+00:00",
+      "retrieved_at": "2026-11-29T13:30:47.290455+00:00",
       "status": "AVAILABLE",
       "sha256": "561d1135bcf91222e3a09b008c13e2225a040c3ec92ead3a769df586e4dc76fd"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/21/results/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:29.603488+00:00",
+      "retrieved_at": "2026-11-29T13:30:47.609729+00:00",
       "status": "AVAILABLE",
       "sha256": "e28f220a63d05b4aff7f54ea81dd01f3dc2595fb550845908c71b40327a97a4c"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/15/results/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:29.758803+00:00",
+      "retrieved_at": "2026-11-29T13:30:47.984269+00:00",
       "status": "AVAILABLE",
       "sha256": "5d9b3313e141040bacd1f5e68569761da73951bc75e297a8a830375c46921ae2"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/1/results/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:31.167268+00:00",
+      "retrieved_at": "2026-11-29T13:30:49.591090+00:00",
       "status": "AVAILABLE",
       "sha256": "392b932061ff38c748797cbb0c9fcc840d3d224ec48736b864d20bab4eeadde2"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/1/qualifying/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:31.722447+00:00",
+      "retrieved_at": "2026-11-29T13:30:50.127355+00:00",
       "status": "AVAILABLE",
       "sha256": "1e92af0dda33ae305b61f2b20e1930bf28ef0376462da621421c244b56179916"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/2/results/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:32.273074+00:00",
+      "retrieved_at": "2026-11-29T13:30:50.639774+00:00",
       "status": "AVAILABLE",
       "sha256": "87cc8cd5ff037bd321ae28fcff7c04b4576cc6867904af0153dd49971ce8e08d"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/2/qualifying/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:32.848456+00:00",
+      "retrieved_at": "2026-11-29T13:30:51.148129+00:00",
       "status": "AVAILABLE",
       "sha256": "3665274ca67977c4a4cc5e864669294f7d457d0aaa6c24ecaf817de440be3228"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/3/results/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:33.392260+00:00",
+      "retrieved_at": "2026-11-29T13:30:51.641838+00:00",
       "status": "AVAILABLE",
       "sha256": "a73b1695b2deb8301ed67e5e1cf9d452cc7f3930b410ac0f01d64a8e9af67ae4"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/3/qualifying/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:33.946998+00:00",
+      "retrieved_at": "2026-11-29T13:30:52.133605+00:00",
       "status": "AVAILABLE",
       "sha256": "cc0627d14cfa2f337499e5edc126d8e3abab970c56fced134862480976ad0607"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/4/results/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:34.485837+00:00",
+      "retrieved_at": "2026-11-29T13:30:52.613607+00:00",
       "status": "AVAILABLE",
       "sha256": "672edc7e2cd2343b84d672ef0258706f47e5385bba1206f15496b6db462cef4d"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/4/qualifying/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:35.021529+00:00",
+      "retrieved_at": "2026-11-29T13:30:53.131098+00:00",
       "status": "AVAILABLE",
       "sha256": "c077d360622ca50a1b2adf7bba35783b2c3ce7ab165ba28ab7daabf6f3a50891"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/5/results/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:35.537477+00:00",
+      "retrieved_at": "2026-11-29T13:30:53.602533+00:00",
       "status": "AVAILABLE",
       "sha256": "1a9e39e374eea55c3059704eb43010d0593534b25583e717d1293a6122fca26e"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/5/qualifying/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:36.085694+00:00",
+      "retrieved_at": "2026-11-29T13:30:54.135382+00:00",
       "status": "AVAILABLE",
       "sha256": "6521f908da06833e3f2ad26eb4f19a2963d16991be2a9dabcd27ae9e4a8d0f95"
     },
@@ -11786,25 +11786,25 @@
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/19/results/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:28.829443+00:00",
+      "retrieved_at": "2026-11-29T13:30:46.931910+00:00",
       "status": "CACHED",
       "sha256": "e667dd407e36f1fe1b8c963ff968490efa25f0d73c1d6eb2c04dcd26f217b031"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/21/results/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:29.603488+00:00",
+      "retrieved_at": "2026-11-29T13:30:47.609729+00:00",
       "status": "CACHED",
       "sha256": "e28f220a63d05b4aff7f54ea81dd01f3dc2595fb550845908c71b40327a97a4c"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/21/results/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:29.603488+00:00",
+      "retrieved_at": "2026-11-29T13:30:47.609729+00:00",
       "status": "CACHED",
       "sha256": "e28f220a63d05b4aff7f54ea81dd01f3dc2595fb550845908c71b40327a97a4c"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/19/results/?limit=100",
-      "retrieved_at": "2026-11-29T03:47:28.829443+00:00",
+      "retrieved_at": "2026-11-29T13:30:46.931910+00:00",
       "status": "CACHED",
       "sha256": "e667dd407e36f1fe1b8c963ff968490efa25f0d73c1d6eb2c04dcd26f217b031"
     }
@@ -11812,7 +11812,7 @@
   "evaluated_races": 7,
   "fia_archive": {
     "status": "HISTORICAL",
-    "checked_at": "2026-11-28T16:25:00.859803+05:30",
+    "checked_at": "2026-11-29T16:30:10.921262+05:30",
     "source_authority": "official_fia",
     "source_status": "official_live",
     "errors": [
@@ -11824,6 +11824,230 @@
     ],
     "documents": [
       {
+        "document_id": "6f464f6327f4c8a0",
+        "title": "Doc 39 - Provisional Starting Grid Published on 28.11.26 21:35 CET",
+        "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_starting_grid.pdf",
+        "download_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_starting_grid.pdf",
+        "source_authority": "official_fia",
+        "source_status": "official_live",
+        "published_at": "2026-11-28T20:31:00+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226006+00:00",
+        "verification_status": "indexed",
+        "is_official": true,
+        "is_verified": true,
+        "is_stale": false,
+        "error_summary": null,
+        "parse_error": null
+      },
+      {
+        "document_id": "cc307a2d053a0314",
+        "title": "Doc 38 - Final Qualifying Classification Published on 28.11.26 21:31 CET",
+        "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_qualifying_classification.pdf",
+        "download_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_qualifying_classification.pdf",
+        "source_authority": "official_fia",
+        "source_status": "official_live",
+        "published_at": "2026-11-28T20:17:00+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226013+00:00",
+        "verification_status": "indexed",
+        "is_official": true,
+        "is_verified": true,
+        "is_stale": false,
+        "error_summary": null,
+        "parse_error": null
+      },
+      {
+        "document_id": "643c9dbd99d89c62",
+        "title": "Doc 37 - P3 and Qualifying Scrutineering Published on 28.11.26 21:17 CET",
+        "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_p3_and_qualifying_scrutineering.pdf",
+        "download_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_p3_and_qualifying_scrutineering.pdf",
+        "source_authority": "official_fia",
+        "source_status": "official_live",
+        "published_at": null,
+        "fetched_at": "2026-11-29T11:00:09.226017+00:00",
+        "verification_status": "indexed",
+        "is_official": true,
+        "is_verified": true,
+        "is_stale": false,
+        "error_summary": null,
+        "parse_error": null
+      },
+      {
+        "document_id": "4fd767e6c3791be9",
+        "title": "Doc 36 - Infringement - Car 51 - Unnecessarily impeding of Car 5 Published on 28.11.26 21:00 CET",
+        "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_51_-_unnecessarily_impeding_of_car_5.pdf",
+        "download_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_51_-_unnecessarily_impeding_of_car_5.pdf",
+        "source_authority": "official_fia",
+        "source_status": "official_live",
+        "published_at": "2026-11-28T19:30:00+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226021+00:00",
+        "verification_status": "indexed",
+        "is_official": true,
+        "is_verified": true,
+        "is_stale": false,
+        "error_summary": null,
+        "parse_error": null
+      },
+      {
+        "document_id": "bbe5266f14850c06",
+        "title": "Doc 35 - Decision - Qualifying SC2-SC1 Times Published on 28.11.26 20:30 CET",
+        "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_decision_-_qualifying_sc2-sc1_times.pdf",
+        "download_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_decision_-_qualifying_sc2-sc1_times.pdf",
+        "source_authority": "official_fia",
+        "source_status": "official_live",
+        "published_at": "2026-11-28T19:25:00+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226025+00:00",
+        "verification_status": "indexed",
+        "is_official": true,
+        "is_verified": true,
+        "is_stale": false,
+        "error_summary": null,
+        "parse_error": null
+      },
+      {
+        "document_id": "978046de99135819",
+        "title": "Doc 34 - Infringement - Qualifying Deleted Lap Times Published on 28.11.26 20:25 CET",
+        "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_qualifying_deleted_lap_times.pdf",
+        "download_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_qualifying_deleted_lap_times.pdf",
+        "source_authority": "official_fia",
+        "source_status": "official_live",
+        "published_at": "2026-11-28T19:16:00+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226029+00:00",
+        "verification_status": "indexed",
+        "is_official": true,
+        "is_verified": true,
+        "is_stale": false,
+        "error_summary": null,
+        "parse_error": null
+      },
+      {
+        "document_id": "1a109eba25bf0bf2",
+        "title": "Doc 33 - Provisional Qualifying Classification Published on 28.11.26 20:16 CET",
+        "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_qualifying_classification.pdf",
+        "download_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_qualifying_classification.pdf",
+        "source_authority": "official_fia",
+        "source_status": "official_live",
+        "published_at": "2026-11-28T18:50:00+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226032+00:00",
+        "verification_status": "indexed",
+        "is_official": true,
+        "is_verified": true,
+        "is_stale": false,
+        "error_summary": null,
+        "parse_error": null
+      },
+      {
+        "document_id": "d82e02199c515a08",
+        "title": "Doc 32 - Summons - Car 51 - Alleged impeding of Car 5 Published on 28.11.26 19:50 CET",
+        "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_51_-_alleged_impeding_of_car_5.pdf",
+        "download_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_51_-_alleged_impeding_of_car_5.pdf",
+        "source_authority": "official_fia",
+        "source_status": "official_live",
+        "published_at": "2026-11-28T18:50:00+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226040+00:00",
+        "verification_status": "indexed",
+        "is_official": true,
+        "is_verified": true,
+        "is_stale": false,
+        "error_summary": null,
+        "parse_error": null
+      },
+      {
+        "document_id": "92eb559482aabf78",
+        "title": "Doc 31 - Summons - Car 5 - Alleged impeding by Car 51 Published on 28.11.26 19:50 CET",
+        "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_5_-_alleged_impeding_by_car_51.pdf",
+        "download_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_5_-_alleged_impeding_by_car_51.pdf",
+        "source_authority": "official_fia",
+        "source_status": "official_live",
+        "published_at": "2026-11-28T16:05:00+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226044+00:00",
+        "verification_status": "indexed",
+        "is_official": true,
+        "is_verified": true,
+        "is_stale": false,
+        "error_summary": null,
+        "parse_error": null
+      },
+      {
+        "document_id": "9f064e2a33b8c80c",
+        "title": "Doc 30 - Power Unit Information V2 Published on 28.11.26 17:05 CET",
+        "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_power_unit_information_v2.pdf",
+        "download_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_power_unit_information_v2.pdf",
+        "source_authority": "official_fia",
+        "source_status": "official_live",
+        "published_at": "2026-11-28T16:00:00+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226048+00:00",
+        "verification_status": "indexed",
+        "is_official": true,
+        "is_verified": true,
+        "is_stale": false,
+        "error_summary": null,
+        "parse_error": null
+      },
+      {
+        "document_id": "b2dc71394d3c0a4d",
+        "title": "Doc 29 - Infringement - Free Practice 3 Deleted Lap Times Published on 28.11.26 17:00 CET",
+        "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_free_practice_3_deleted_lap_times.pdf",
+        "download_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_free_practice_3_deleted_lap_times.pdf",
+        "source_authority": "official_fia",
+        "source_status": "official_live",
+        "published_at": "2026-11-28T15:50:00+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226051+00:00",
+        "verification_status": "indexed",
+        "is_official": true,
+        "is_verified": true,
+        "is_stale": false,
+        "error_summary": null,
+        "parse_error": null
+      },
+      {
+        "document_id": "ac134fa98ea44604",
+        "title": "Doc 28 - Free Practice 3 Classification Published on 28.11.26 16:50 CET",
+        "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_free_practice_3_classification.pdf",
+        "download_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_free_practice_3_classification.pdf",
+        "source_authority": "official_fia",
+        "source_status": "official_live",
+        "published_at": "2026-11-28T11:46:00+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226054+00:00",
+        "verification_status": "indexed",
+        "is_official": true,
+        "is_verified": true,
+        "is_stale": false,
+        "error_summary": null,
+        "parse_error": null
+      },
+      {
+        "document_id": "82b2f7decfa5390e",
+        "title": "Doc 27 - Curfew Published on 28.11.26 12:46 CET",
+        "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_curfew_0.pdf",
+        "download_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_curfew_0.pdf",
+        "source_authority": "official_fia",
+        "source_status": "official_live",
+        "published_at": "2026-11-28T11:44:00+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226057+00:00",
+        "verification_status": "indexed",
+        "is_official": true,
+        "is_verified": true,
+        "is_stale": false,
+        "error_summary": null,
+        "parse_error": null
+      },
+      {
+        "document_id": "d0c5cfc1b962b00e",
+        "title": "Doc 26 - Post-Qualifying Procedure Published on 28.11.26 12:44 CET",
+        "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_post-qualifying_procedure.pdf",
+        "download_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_post-qualifying_procedure.pdf",
+        "source_authority": "official_fia",
+        "source_status": "official_live",
+        "published_at": "2026-11-27T19:43:00+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226060+00:00",
+        "verification_status": "indexed",
+        "is_official": true,
+        "is_verified": true,
+        "is_stale": false,
+        "error_summary": null,
+        "parse_error": null
+      },
+      {
         "document_id": "efe9c26f079eb3ee",
         "title": "Doc 25 - FP1 and FP2 Scrutineering Published on 27.11.26 20:43 CET",
         "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_fp1_and_fp2_scrutineering.pdf",
@@ -11831,7 +12055,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-27T19:08:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079029+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226063+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -11847,7 +12071,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-27T18:51:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079034+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226066+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -11863,7 +12087,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079038+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226069+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -11879,7 +12103,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-27T18:32:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079041+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226072+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -11895,7 +12119,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-27T18:49:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079044+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226075+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -11911,7 +12135,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-27T16:38:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079047+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226078+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -11927,7 +12151,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-27T16:23:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079050+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226081+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -11943,7 +12167,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-27T16:20:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079056+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226084+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -11959,7 +12183,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-27T14:45:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079060+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226087+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -11975,7 +12199,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-27T14:23:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079063+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226089+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -11991,7 +12215,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-27T12:23:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079065+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226092+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12007,7 +12231,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-27T12:21:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079068+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226095+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12023,7 +12247,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-27T11:00:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079070+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226098+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12039,7 +12263,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-27T10:35:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079073+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226101+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12055,7 +12279,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-27T09:57:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079075+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226103+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12071,7 +12295,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-27T09:38:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079077+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226106+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12087,7 +12311,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-27T09:37:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079079+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226109+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12103,7 +12327,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079082+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226112+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12119,7 +12343,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-26T18:06:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079084+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226115+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12135,7 +12359,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079086+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226118+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12151,7 +12375,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-26T16:19:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079088+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226121+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12167,7 +12391,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-25T14:05:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079090+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226124+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12183,7 +12407,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-25T13:41:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079092+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226127+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12199,7 +12423,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": "2026-11-25T13:31:00+00:00",
-        "fetched_at": "2026-11-28T10:54:59.079095+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226130+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12215,7 +12439,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079097+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226133+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12231,7 +12455,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079099+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226136+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12247,7 +12471,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079101+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226139+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12263,7 +12487,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079103+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226145+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12279,7 +12503,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079106+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226148+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12295,7 +12519,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079108+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226151+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12311,7 +12535,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079110+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226153+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12327,7 +12551,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079112+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226156+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12343,7 +12567,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079115+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226159+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12359,7 +12583,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079118+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226162+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12375,7 +12599,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079120+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226165+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12391,7 +12615,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079122+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226167+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12407,7 +12631,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079124+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226170+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12423,7 +12647,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079126+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226173+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12439,7 +12663,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079128+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226176+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12455,7 +12679,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079130+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226178+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12471,7 +12695,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079132+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226181+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12487,7 +12711,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079136+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226184+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12503,7 +12727,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079138+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226187+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12519,7 +12743,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079140+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226189+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12535,7 +12759,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079142+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226192+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12551,7 +12775,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079146+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226194+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12567,7 +12791,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079148+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226197+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
@@ -12583,7 +12807,7 @@
         "source_authority": "official_fia",
         "source_status": "official_live",
         "published_at": null,
-        "fetched_at": "2026-11-28T10:54:59.079150+00:00",
+        "fetched_at": "2026-11-29T11:00:09.226200+00:00",
         "verification_status": "indexed",
         "is_official": true,
         "is_verified": true,
