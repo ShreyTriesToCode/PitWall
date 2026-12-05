@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-05T14:29:18.151437+00:00",
+  "generated_at": "2026-12-05T22:21:37.031673+00:00",
   "calendar": [
     {
       "id": "2026:1:race",
@@ -919,7 +919,585 @@
     },
     "reason": null
   },
-  "prediction": null,
+  "prediction": {
+    "prediction_id": "efabcbdcea2925bd909978b0eea91961e5455fcfb4fa55e8cbe025b3f0c1de55",
+    "race_id": "2026:23:race",
+    "event": {
+      "id": "2026:23:race",
+      "season": 2026,
+      "round": 23,
+      "name": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina Circuit",
+      "location": "Abu Dhabi",
+      "date": "2026-12-06",
+      "start_at": "2026-12-06T13:00:00+00:00",
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "start_at": "2026-12-04T09:30:00+00:00",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Practice 2",
+          "start_at": "2026-12-04T13:00:00+00:00",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Practice 3",
+          "start_at": "2026-12-05T10:30:00+00:00",
+          "date": "2026-12-05"
+        },
+        {
+          "name": "Qualifying",
+          "start_at": "2026-12-05T14:00:00+00:00",
+          "date": "2026-12-05"
+        },
+        {
+          "name": "Race",
+          "start_at": "2026-12-06T13:00:00+00:00",
+          "date": "2026-12-06"
+        }
+      ],
+      "source_url": "https://api.jolpi.ca/ergast/f1/2026/23/races/"
+    },
+    "season": 2026,
+    "round": 23,
+    "target_type": "race",
+    "model_version": "qualifying-order-v1",
+    "feature_version": "qualifying-position-v1",
+    "generated_at": "2026-12-05T22:21:27.540353+00:00",
+    "data_cutoff": "2026-12-05T22:21:27.538677+00:00",
+    "training_data_cutoff": null,
+    "input_hash": "ef27e0d7d83909abcf6c65fa9da1530b33bd957462e0fe2e5f292eb8af0f70bd",
+    "sources": [
+      {
+        "url": "https://api.jolpi.ca/ergast/f1/2026/races/?limit=100",
+        "retrieved_at": "2026-12-05T22:21:26.863701+00:00",
+        "status": "AVAILABLE",
+        "sha256": "378bd15ca9e2c3655c1aa768042491cdae0284df26d7cb3ea3fd9c958c9003ee"
+      },
+      {
+        "url": "https://api.jolpi.ca/ergast/f1/2026/last/results/?limit=100",
+        "retrieved_at": "2026-12-05T22:21:27.211870+00:00",
+        "status": "AVAILABLE",
+        "sha256": "9551c9299b19f4b5f34951cf77effd28ac7f7b7e2f8b423bb9dffb34934015c5"
+      },
+      {
+        "url": "https://api.jolpi.ca/ergast/f1/2026/23/qualifying/?limit=100",
+        "retrieved_at": "2026-12-05T22:21:27.538677+00:00",
+        "status": "AVAILABLE",
+        "sha256": "2f6075ccb7ffb4ffa200af97cdf89944f6de39d41ee5f9d7e82e67edde663fb3"
+      }
+    ],
+    "inputs": {
+      "qualifying": [
+        {
+          "driver_id": "hadjar",
+          "name": "Isack Hadjar",
+          "team": "Red Bull",
+          "position": 1,
+          "status": null,
+          "points": null,
+          "q1": "1:24.544",
+          "q2": "1:24.110",
+          "q3": "1:23.956"
+        },
+        {
+          "driver_id": "antonelli",
+          "name": "Andrea Kimi Antonelli",
+          "team": "Mercedes",
+          "position": 2,
+          "status": null,
+          "points": null,
+          "q1": "1:25.142",
+          "q2": "1:24.692",
+          "q3": "1:24.073"
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "team": "Mercedes",
+          "position": 3,
+          "status": null,
+          "points": null,
+          "q1": "1:24.965",
+          "q2": "1:24.495",
+          "q3": "1:24.160"
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "team": "Red Bull",
+          "position": 4,
+          "status": null,
+          "points": null,
+          "q1": "1:24.635",
+          "q2": "1:24.171",
+          "q3": "1:24.164"
+        },
+        {
+          "driver_id": "piastri",
+          "name": "Oscar Piastri",
+          "team": "McLaren",
+          "position": 5,
+          "status": null,
+          "points": null,
+          "q1": "1:25.028",
+          "q2": "1:24.360",
+          "q3": "1:24.222"
+        },
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "team": "Ferrari",
+          "position": 6,
+          "status": null,
+          "points": null,
+          "q1": "1:25.000",
+          "q2": "1:24.578",
+          "q3": "1:24.225"
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "team": "McLaren",
+          "position": 7,
+          "status": null,
+          "points": null,
+          "q1": "1:25.303",
+          "q2": "1:24.534",
+          "q3": "1:24.309"
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "team": "Ferrari",
+          "position": 8,
+          "status": null,
+          "points": null,
+          "q1": "1:24.980",
+          "q2": "1:24.648",
+          "q3": "1:24.390"
+        },
+        {
+          "driver_id": "arvid_lindblad",
+          "name": "Arvid Lindblad",
+          "team": "RB F1 Team",
+          "position": 9,
+          "status": null,
+          "points": null,
+          "q1": "1:25.171",
+          "q2": "1:24.713",
+          "q3": "1:24.966"
+        },
+        {
+          "driver_id": "lawson",
+          "name": "Liam Lawson",
+          "team": "RB F1 Team",
+          "position": 10,
+          "status": null,
+          "points": null,
+          "q1": "1:25.375",
+          "q2": "1:25.053",
+          "q3": "1:25.219"
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "team": "Alpine F1 Team",
+          "position": 11,
+          "status": null,
+          "points": null,
+          "q1": "1:25.503",
+          "q2": "1:25.169",
+          "q3": null
+        },
+        {
+          "driver_id": "hulkenberg",
+          "name": "Nico Hülkenberg",
+          "team": "Audi",
+          "position": 12,
+          "status": null,
+          "points": null,
+          "q1": "1:25.414",
+          "q2": "1:25.210",
+          "q3": null
+        },
+        {
+          "driver_id": "colapinto",
+          "name": "Franco Colapinto",
+          "team": "Alpine F1 Team",
+          "position": 13,
+          "status": null,
+          "points": null,
+          "q1": "1:25.738",
+          "q2": "1:25.320",
+          "q3": null
+        },
+        {
+          "driver_id": "bearman",
+          "name": "Oliver Bearman",
+          "team": "Haas F1 Team",
+          "position": 14,
+          "status": null,
+          "points": null,
+          "q1": "1:25.602",
+          "q2": "1:25.548",
+          "q3": null
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "team": "Williams",
+          "position": 15,
+          "status": null,
+          "points": null,
+          "q1": "1:26.051",
+          "q2": "1:25.801",
+          "q3": null
+        },
+        {
+          "driver_id": "bortoleto",
+          "name": "Gabriel Bortoleto",
+          "team": "Audi",
+          "position": 16,
+          "status": null,
+          "points": null,
+          "q1": "1:25.476",
+          "q2": "",
+          "q3": null
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "team": "Williams",
+          "position": 17,
+          "status": null,
+          "points": null,
+          "q1": "1:26.102",
+          "q2": null,
+          "q3": null
+        },
+        {
+          "driver_id": "rafael_camara",
+          "name": "Rafael Camara",
+          "team": "Haas F1 Team",
+          "position": 18,
+          "status": null,
+          "points": null,
+          "q1": "1:26.458",
+          "q2": null,
+          "q3": null
+        },
+        {
+          "driver_id": "alonso",
+          "name": "Fernando Alonso",
+          "team": "Aston Martin",
+          "position": 19,
+          "status": null,
+          "points": null,
+          "q1": "1:26.513",
+          "q2": null,
+          "q3": null
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "team": "Aston Martin",
+          "position": 20,
+          "status": null,
+          "points": null,
+          "q1": "1:26.810",
+          "q2": null,
+          "q3": null
+        },
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
+          "position": 21,
+          "status": null,
+          "points": null,
+          "q1": "1:26.851",
+          "q2": null,
+          "q3": null
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "team": "Cadillac F1 Team",
+          "position": 22,
+          "status": null,
+          "points": null,
+          "q1": "1:26.994",
+          "q2": null,
+          "q3": null
+        }
+      ]
+    },
+    "objective": "final_classification_rank",
+    "stage": "post_qualifying",
+    "full_grid": [
+      {
+        "driver_id": "hadjar",
+        "name": "Isack Hadjar",
+        "team": "Red Bull",
+        "qualifying_position": 1,
+        "ranking_score": 1,
+        "rank": 1
+      },
+      {
+        "driver_id": "antonelli",
+        "name": "Andrea Kimi Antonelli",
+        "team": "Mercedes",
+        "qualifying_position": 2,
+        "ranking_score": 2,
+        "rank": 2
+      },
+      {
+        "driver_id": "russell",
+        "name": "George Russell",
+        "team": "Mercedes",
+        "qualifying_position": 3,
+        "ranking_score": 3,
+        "rank": 3
+      },
+      {
+        "driver_id": "max_verstappen",
+        "name": "Max Verstappen",
+        "team": "Red Bull",
+        "qualifying_position": 4,
+        "ranking_score": 4,
+        "rank": 4
+      },
+      {
+        "driver_id": "piastri",
+        "name": "Oscar Piastri",
+        "team": "McLaren",
+        "qualifying_position": 5,
+        "ranking_score": 5,
+        "rank": 5
+      },
+      {
+        "driver_id": "hamilton",
+        "name": "Lewis Hamilton",
+        "team": "Ferrari",
+        "qualifying_position": 6,
+        "ranking_score": 6,
+        "rank": 6
+      },
+      {
+        "driver_id": "norris",
+        "name": "Lando Norris",
+        "team": "McLaren",
+        "qualifying_position": 7,
+        "ranking_score": 7,
+        "rank": 7
+      },
+      {
+        "driver_id": "leclerc",
+        "name": "Charles Leclerc",
+        "team": "Ferrari",
+        "qualifying_position": 8,
+        "ranking_score": 8,
+        "rank": 8
+      },
+      {
+        "driver_id": "arvid_lindblad",
+        "name": "Arvid Lindblad",
+        "team": "RB F1 Team",
+        "qualifying_position": 9,
+        "ranking_score": 9,
+        "rank": 9
+      },
+      {
+        "driver_id": "lawson",
+        "name": "Liam Lawson",
+        "team": "RB F1 Team",
+        "qualifying_position": 10,
+        "ranking_score": 10,
+        "rank": 10
+      },
+      {
+        "driver_id": "gasly",
+        "name": "Pierre Gasly",
+        "team": "Alpine F1 Team",
+        "qualifying_position": 11,
+        "ranking_score": 11,
+        "rank": 11
+      },
+      {
+        "driver_id": "hulkenberg",
+        "name": "Nico Hülkenberg",
+        "team": "Audi",
+        "qualifying_position": 12,
+        "ranking_score": 12,
+        "rank": 12
+      },
+      {
+        "driver_id": "colapinto",
+        "name": "Franco Colapinto",
+        "team": "Alpine F1 Team",
+        "qualifying_position": 13,
+        "ranking_score": 13,
+        "rank": 13
+      },
+      {
+        "driver_id": "bearman",
+        "name": "Oliver Bearman",
+        "team": "Haas F1 Team",
+        "qualifying_position": 14,
+        "ranking_score": 14,
+        "rank": 14
+      },
+      {
+        "driver_id": "sainz",
+        "name": "Carlos Sainz",
+        "team": "Williams",
+        "qualifying_position": 15,
+        "ranking_score": 15,
+        "rank": 15
+      },
+      {
+        "driver_id": "bortoleto",
+        "name": "Gabriel Bortoleto",
+        "team": "Audi",
+        "qualifying_position": 16,
+        "ranking_score": 16,
+        "rank": 16
+      },
+      {
+        "driver_id": "albon",
+        "name": "Alexander Albon",
+        "team": "Williams",
+        "qualifying_position": 17,
+        "ranking_score": 17,
+        "rank": 17
+      },
+      {
+        "driver_id": "rafael_camara",
+        "name": "Rafael Camara",
+        "team": "Haas F1 Team",
+        "qualifying_position": 18,
+        "ranking_score": 18,
+        "rank": 18
+      },
+      {
+        "driver_id": "alonso",
+        "name": "Fernando Alonso",
+        "team": "Aston Martin",
+        "qualifying_position": 19,
+        "ranking_score": 19,
+        "rank": 19
+      },
+      {
+        "driver_id": "stroll",
+        "name": "Lance Stroll",
+        "team": "Aston Martin",
+        "qualifying_position": 20,
+        "ranking_score": 20,
+        "rank": 20
+      },
+      {
+        "driver_id": "bottas",
+        "name": "Valtteri Bottas",
+        "team": "Cadillac F1 Team",
+        "qualifying_position": 21,
+        "ranking_score": 21,
+        "rank": 21
+      },
+      {
+        "driver_id": "perez",
+        "name": "Sergio Pérez",
+        "team": "Cadillac F1 Team",
+        "qualifying_position": 22,
+        "ranking_score": 22,
+        "rank": 22
+      }
+    ],
+    "top10": [
+      {
+        "driver_id": "hadjar",
+        "name": "Isack Hadjar",
+        "team": "Red Bull",
+        "qualifying_position": 1,
+        "ranking_score": 1,
+        "rank": 1
+      },
+      {
+        "driver_id": "antonelli",
+        "name": "Andrea Kimi Antonelli",
+        "team": "Mercedes",
+        "qualifying_position": 2,
+        "ranking_score": 2,
+        "rank": 2
+      },
+      {
+        "driver_id": "russell",
+        "name": "George Russell",
+        "team": "Mercedes",
+        "qualifying_position": 3,
+        "ranking_score": 3,
+        "rank": 3
+      },
+      {
+        "driver_id": "max_verstappen",
+        "name": "Max Verstappen",
+        "team": "Red Bull",
+        "qualifying_position": 4,
+        "ranking_score": 4,
+        "rank": 4
+      },
+      {
+        "driver_id": "piastri",
+        "name": "Oscar Piastri",
+        "team": "McLaren",
+        "qualifying_position": 5,
+        "ranking_score": 5,
+        "rank": 5
+      },
+      {
+        "driver_id": "hamilton",
+        "name": "Lewis Hamilton",
+        "team": "Ferrari",
+        "qualifying_position": 6,
+        "ranking_score": 6,
+        "rank": 6
+      },
+      {
+        "driver_id": "norris",
+        "name": "Lando Norris",
+        "team": "McLaren",
+        "qualifying_position": 7,
+        "ranking_score": 7,
+        "rank": 7
+      },
+      {
+        "driver_id": "leclerc",
+        "name": "Charles Leclerc",
+        "team": "Ferrari",
+        "qualifying_position": 8,
+        "ranking_score": 8,
+        "rank": 8
+      },
+      {
+        "driver_id": "arvid_lindblad",
+        "name": "Arvid Lindblad",
+        "team": "RB F1 Team",
+        "qualifying_position": 9,
+        "ranking_score": 9,
+        "rank": 9
+      },
+      {
+        "driver_id": "lawson",
+        "name": "Liam Lawson",
+        "team": "RB F1 Team",
+        "qualifying_position": 10,
+        "ranking_score": 10,
+        "rank": 10
+      }
+    ]
+  },
   "latest_result": {
     "event": {
       "id": "2026:22:race",
@@ -1185,7 +1763,7 @@
     ],
     "source": {
       "url": "https://api.jolpi.ca/ergast/f1/2026/last/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:05.471737+00:00",
+      "retrieved_at": "2026-12-05T22:21:27.211870+00:00",
       "status": "AVAILABLE",
       "sha256": "9551c9299b19f4b5f34951cf77effd28ac7f7b7e2f8b423bb9dffb34934015c5"
     }
@@ -5817,6 +6395,585 @@
           "driver_id": "colapinto",
           "name": "Franco Colapinto",
           "team": "Alpine F1 Team",
+          "qualifying_position": 10,
+          "ranking_score": 10,
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "prediction_id": "efabcbdcea2925bd909978b0eea91961e5455fcfb4fa55e8cbe025b3f0c1de55",
+      "race_id": "2026:23:race",
+      "event": {
+        "id": "2026:23:race",
+        "season": 2026,
+        "round": 23,
+        "name": "Abu Dhabi Grand Prix",
+        "circuit": "Yas Marina Circuit",
+        "location": "Abu Dhabi",
+        "date": "2026-12-06",
+        "start_at": "2026-12-06T13:00:00+00:00",
+        "sessions": [
+          {
+            "name": "Practice 1",
+            "start_at": "2026-12-04T09:30:00+00:00",
+            "date": "2026-12-04"
+          },
+          {
+            "name": "Practice 2",
+            "start_at": "2026-12-04T13:00:00+00:00",
+            "date": "2026-12-04"
+          },
+          {
+            "name": "Practice 3",
+            "start_at": "2026-12-05T10:30:00+00:00",
+            "date": "2026-12-05"
+          },
+          {
+            "name": "Qualifying",
+            "start_at": "2026-12-05T14:00:00+00:00",
+            "date": "2026-12-05"
+          },
+          {
+            "name": "Race",
+            "start_at": "2026-12-06T13:00:00+00:00",
+            "date": "2026-12-06"
+          }
+        ],
+        "source_url": "https://api.jolpi.ca/ergast/f1/2026/23/races/"
+      },
+      "season": 2026,
+      "round": 23,
+      "target_type": "race",
+      "model_version": "qualifying-order-v1",
+      "feature_version": "qualifying-position-v1",
+      "generated_at": "2026-12-05T22:21:27.540353+00:00",
+      "data_cutoff": "2026-12-05T22:21:27.538677+00:00",
+      "training_data_cutoff": null,
+      "input_hash": "ef27e0d7d83909abcf6c65fa9da1530b33bd957462e0fe2e5f292eb8af0f70bd",
+      "sources": [
+        {
+          "url": "https://api.jolpi.ca/ergast/f1/2026/races/?limit=100",
+          "retrieved_at": "2026-12-05T22:21:26.863701+00:00",
+          "status": "AVAILABLE",
+          "sha256": "378bd15ca9e2c3655c1aa768042491cdae0284df26d7cb3ea3fd9c958c9003ee"
+        },
+        {
+          "url": "https://api.jolpi.ca/ergast/f1/2026/last/results/?limit=100",
+          "retrieved_at": "2026-12-05T22:21:27.211870+00:00",
+          "status": "AVAILABLE",
+          "sha256": "9551c9299b19f4b5f34951cf77effd28ac7f7b7e2f8b423bb9dffb34934015c5"
+        },
+        {
+          "url": "https://api.jolpi.ca/ergast/f1/2026/23/qualifying/?limit=100",
+          "retrieved_at": "2026-12-05T22:21:27.538677+00:00",
+          "status": "AVAILABLE",
+          "sha256": "2f6075ccb7ffb4ffa200af97cdf89944f6de39d41ee5f9d7e82e67edde663fb3"
+        }
+      ],
+      "inputs": {
+        "qualifying": [
+          {
+            "driver_id": "hadjar",
+            "name": "Isack Hadjar",
+            "team": "Red Bull",
+            "position": 1,
+            "status": null,
+            "points": null,
+            "q1": "1:24.544",
+            "q2": "1:24.110",
+            "q3": "1:23.956"
+          },
+          {
+            "driver_id": "antonelli",
+            "name": "Andrea Kimi Antonelli",
+            "team": "Mercedes",
+            "position": 2,
+            "status": null,
+            "points": null,
+            "q1": "1:25.142",
+            "q2": "1:24.692",
+            "q3": "1:24.073"
+          },
+          {
+            "driver_id": "russell",
+            "name": "George Russell",
+            "team": "Mercedes",
+            "position": 3,
+            "status": null,
+            "points": null,
+            "q1": "1:24.965",
+            "q2": "1:24.495",
+            "q3": "1:24.160"
+          },
+          {
+            "driver_id": "max_verstappen",
+            "name": "Max Verstappen",
+            "team": "Red Bull",
+            "position": 4,
+            "status": null,
+            "points": null,
+            "q1": "1:24.635",
+            "q2": "1:24.171",
+            "q3": "1:24.164"
+          },
+          {
+            "driver_id": "piastri",
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "position": 5,
+            "status": null,
+            "points": null,
+            "q1": "1:25.028",
+            "q2": "1:24.360",
+            "q3": "1:24.222"
+          },
+          {
+            "driver_id": "hamilton",
+            "name": "Lewis Hamilton",
+            "team": "Ferrari",
+            "position": 6,
+            "status": null,
+            "points": null,
+            "q1": "1:25.000",
+            "q2": "1:24.578",
+            "q3": "1:24.225"
+          },
+          {
+            "driver_id": "norris",
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "position": 7,
+            "status": null,
+            "points": null,
+            "q1": "1:25.303",
+            "q2": "1:24.534",
+            "q3": "1:24.309"
+          },
+          {
+            "driver_id": "leclerc",
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "position": 8,
+            "status": null,
+            "points": null,
+            "q1": "1:24.980",
+            "q2": "1:24.648",
+            "q3": "1:24.390"
+          },
+          {
+            "driver_id": "arvid_lindblad",
+            "name": "Arvid Lindblad",
+            "team": "RB F1 Team",
+            "position": 9,
+            "status": null,
+            "points": null,
+            "q1": "1:25.171",
+            "q2": "1:24.713",
+            "q3": "1:24.966"
+          },
+          {
+            "driver_id": "lawson",
+            "name": "Liam Lawson",
+            "team": "RB F1 Team",
+            "position": 10,
+            "status": null,
+            "points": null,
+            "q1": "1:25.375",
+            "q2": "1:25.053",
+            "q3": "1:25.219"
+          },
+          {
+            "driver_id": "gasly",
+            "name": "Pierre Gasly",
+            "team": "Alpine F1 Team",
+            "position": 11,
+            "status": null,
+            "points": null,
+            "q1": "1:25.503",
+            "q2": "1:25.169",
+            "q3": null
+          },
+          {
+            "driver_id": "hulkenberg",
+            "name": "Nico Hülkenberg",
+            "team": "Audi",
+            "position": 12,
+            "status": null,
+            "points": null,
+            "q1": "1:25.414",
+            "q2": "1:25.210",
+            "q3": null
+          },
+          {
+            "driver_id": "colapinto",
+            "name": "Franco Colapinto",
+            "team": "Alpine F1 Team",
+            "position": 13,
+            "status": null,
+            "points": null,
+            "q1": "1:25.738",
+            "q2": "1:25.320",
+            "q3": null
+          },
+          {
+            "driver_id": "bearman",
+            "name": "Oliver Bearman",
+            "team": "Haas F1 Team",
+            "position": 14,
+            "status": null,
+            "points": null,
+            "q1": "1:25.602",
+            "q2": "1:25.548",
+            "q3": null
+          },
+          {
+            "driver_id": "sainz",
+            "name": "Carlos Sainz",
+            "team": "Williams",
+            "position": 15,
+            "status": null,
+            "points": null,
+            "q1": "1:26.051",
+            "q2": "1:25.801",
+            "q3": null
+          },
+          {
+            "driver_id": "bortoleto",
+            "name": "Gabriel Bortoleto",
+            "team": "Audi",
+            "position": 16,
+            "status": null,
+            "points": null,
+            "q1": "1:25.476",
+            "q2": "",
+            "q3": null
+          },
+          {
+            "driver_id": "albon",
+            "name": "Alexander Albon",
+            "team": "Williams",
+            "position": 17,
+            "status": null,
+            "points": null,
+            "q1": "1:26.102",
+            "q2": null,
+            "q3": null
+          },
+          {
+            "driver_id": "rafael_camara",
+            "name": "Rafael Camara",
+            "team": "Haas F1 Team",
+            "position": 18,
+            "status": null,
+            "points": null,
+            "q1": "1:26.458",
+            "q2": null,
+            "q3": null
+          },
+          {
+            "driver_id": "alonso",
+            "name": "Fernando Alonso",
+            "team": "Aston Martin",
+            "position": 19,
+            "status": null,
+            "points": null,
+            "q1": "1:26.513",
+            "q2": null,
+            "q3": null
+          },
+          {
+            "driver_id": "stroll",
+            "name": "Lance Stroll",
+            "team": "Aston Martin",
+            "position": 20,
+            "status": null,
+            "points": null,
+            "q1": "1:26.810",
+            "q2": null,
+            "q3": null
+          },
+          {
+            "driver_id": "bottas",
+            "name": "Valtteri Bottas",
+            "team": "Cadillac F1 Team",
+            "position": 21,
+            "status": null,
+            "points": null,
+            "q1": "1:26.851",
+            "q2": null,
+            "q3": null
+          },
+          {
+            "driver_id": "perez",
+            "name": "Sergio Pérez",
+            "team": "Cadillac F1 Team",
+            "position": 22,
+            "status": null,
+            "points": null,
+            "q1": "1:26.994",
+            "q2": null,
+            "q3": null
+          }
+        ]
+      },
+      "objective": "final_classification_rank",
+      "stage": "post_qualifying",
+      "full_grid": [
+        {
+          "driver_id": "hadjar",
+          "name": "Isack Hadjar",
+          "team": "Red Bull",
+          "qualifying_position": 1,
+          "ranking_score": 1,
+          "rank": 1
+        },
+        {
+          "driver_id": "antonelli",
+          "name": "Andrea Kimi Antonelli",
+          "team": "Mercedes",
+          "qualifying_position": 2,
+          "ranking_score": 2,
+          "rank": 2
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "team": "Mercedes",
+          "qualifying_position": 3,
+          "ranking_score": 3,
+          "rank": 3
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "team": "Red Bull",
+          "qualifying_position": 4,
+          "ranking_score": 4,
+          "rank": 4
+        },
+        {
+          "driver_id": "piastri",
+          "name": "Oscar Piastri",
+          "team": "McLaren",
+          "qualifying_position": 5,
+          "ranking_score": 5,
+          "rank": 5
+        },
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "team": "Ferrari",
+          "qualifying_position": 6,
+          "ranking_score": 6,
+          "rank": 6
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "team": "McLaren",
+          "qualifying_position": 7,
+          "ranking_score": 7,
+          "rank": 7
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "team": "Ferrari",
+          "qualifying_position": 8,
+          "ranking_score": 8,
+          "rank": 8
+        },
+        {
+          "driver_id": "arvid_lindblad",
+          "name": "Arvid Lindblad",
+          "team": "RB F1 Team",
+          "qualifying_position": 9,
+          "ranking_score": 9,
+          "rank": 9
+        },
+        {
+          "driver_id": "lawson",
+          "name": "Liam Lawson",
+          "team": "RB F1 Team",
+          "qualifying_position": 10,
+          "ranking_score": 10,
+          "rank": 10
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "team": "Alpine F1 Team",
+          "qualifying_position": 11,
+          "ranking_score": 11,
+          "rank": 11
+        },
+        {
+          "driver_id": "hulkenberg",
+          "name": "Nico Hülkenberg",
+          "team": "Audi",
+          "qualifying_position": 12,
+          "ranking_score": 12,
+          "rank": 12
+        },
+        {
+          "driver_id": "colapinto",
+          "name": "Franco Colapinto",
+          "team": "Alpine F1 Team",
+          "qualifying_position": 13,
+          "ranking_score": 13,
+          "rank": 13
+        },
+        {
+          "driver_id": "bearman",
+          "name": "Oliver Bearman",
+          "team": "Haas F1 Team",
+          "qualifying_position": 14,
+          "ranking_score": 14,
+          "rank": 14
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "team": "Williams",
+          "qualifying_position": 15,
+          "ranking_score": 15,
+          "rank": 15
+        },
+        {
+          "driver_id": "bortoleto",
+          "name": "Gabriel Bortoleto",
+          "team": "Audi",
+          "qualifying_position": 16,
+          "ranking_score": 16,
+          "rank": 16
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "team": "Williams",
+          "qualifying_position": 17,
+          "ranking_score": 17,
+          "rank": 17
+        },
+        {
+          "driver_id": "rafael_camara",
+          "name": "Rafael Camara",
+          "team": "Haas F1 Team",
+          "qualifying_position": 18,
+          "ranking_score": 18,
+          "rank": 18
+        },
+        {
+          "driver_id": "alonso",
+          "name": "Fernando Alonso",
+          "team": "Aston Martin",
+          "qualifying_position": 19,
+          "ranking_score": 19,
+          "rank": 19
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "team": "Aston Martin",
+          "qualifying_position": 20,
+          "ranking_score": 20,
+          "rank": 20
+        },
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
+          "qualifying_position": 21,
+          "ranking_score": 21,
+          "rank": 21
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "team": "Cadillac F1 Team",
+          "qualifying_position": 22,
+          "ranking_score": 22,
+          "rank": 22
+        }
+      ],
+      "top10": [
+        {
+          "driver_id": "hadjar",
+          "name": "Isack Hadjar",
+          "team": "Red Bull",
+          "qualifying_position": 1,
+          "ranking_score": 1,
+          "rank": 1
+        },
+        {
+          "driver_id": "antonelli",
+          "name": "Andrea Kimi Antonelli",
+          "team": "Mercedes",
+          "qualifying_position": 2,
+          "ranking_score": 2,
+          "rank": 2
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "team": "Mercedes",
+          "qualifying_position": 3,
+          "ranking_score": 3,
+          "rank": 3
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "team": "Red Bull",
+          "qualifying_position": 4,
+          "ranking_score": 4,
+          "rank": 4
+        },
+        {
+          "driver_id": "piastri",
+          "name": "Oscar Piastri",
+          "team": "McLaren",
+          "qualifying_position": 5,
+          "ranking_score": 5,
+          "rank": 5
+        },
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "team": "Ferrari",
+          "qualifying_position": 6,
+          "ranking_score": 6,
+          "rank": 6
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "team": "McLaren",
+          "qualifying_position": 7,
+          "ranking_score": 7,
+          "rank": 7
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "team": "Ferrari",
+          "qualifying_position": 8,
+          "ranking_score": 8,
+          "rank": 8
+        },
+        {
+          "driver_id": "arvid_lindblad",
+          "name": "Arvid Lindblad",
+          "team": "RB F1 Team",
+          "qualifying_position": 9,
+          "ranking_score": 9,
+          "rank": 9
+        },
+        {
+          "driver_id": "lawson",
+          "name": "Liam Lawson",
+          "team": "RB F1 Team",
           "qualifying_position": 10,
           "ranking_score": 10,
           "rank": 10
@@ -11349,156 +12506,162 @@
   "sources": [
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/races/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:05.028621+00:00",
+      "retrieved_at": "2026-12-05T22:21:26.863701+00:00",
       "status": "AVAILABLE",
       "sha256": "378bd15ca9e2c3655c1aa768042491cdae0284df26d7cb3ea3fd9c958c9003ee"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/last/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:05.471737+00:00",
+      "retrieved_at": "2026-12-05T22:21:27.211870+00:00",
       "status": "AVAILABLE",
       "sha256": "9551c9299b19f4b5f34951cf77effd28ac7f7b7e2f8b423bb9dffb34934015c5"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/23/qualifying/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:05.910379+00:00",
+      "retrieved_at": "2026-12-05T22:21:27.538677+00:00",
       "status": "AVAILABLE",
-      "sha256": "ba9818d73089d659da02d6d5916637dc9362165d83508cc941637814a6e5f221"
+      "sha256": "2f6075ccb7ffb4ffa200af97cdf89944f6de39d41ee5f9d7e82e67edde663fb3"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/18/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:06.523470+00:00",
+      "retrieved_at": "2026-12-05T22:21:27.870242+00:00",
       "status": "AVAILABLE",
       "sha256": "45fa2248ed1795b041e24ab8190257776758cc8acffe8436736e7fa4b0a28353"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/20/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:07.138980+00:00",
+      "retrieved_at": "2026-12-05T22:21:28.240113+00:00",
       "status": "AVAILABLE",
       "sha256": "72cd6b31b9dae9954a7953a983795e51cce0643c7fabfe00d9e784863c604cea"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/16/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:07.749298+00:00",
+      "retrieved_at": "2026-12-05T22:21:28.626936+00:00",
       "status": "AVAILABLE",
       "sha256": "ae226e6239df3455db0c8d6f809192cb859fe51ed29dea9927df83671abd8052"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/19/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:08.344588+00:00",
+      "retrieved_at": "2026-12-05T22:21:28.971185+00:00",
       "status": "AVAILABLE",
       "sha256": "e667dd407e36f1fe1b8c963ff968490efa25f0d73c1d6eb2c04dcd26f217b031"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/17/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:08.972731+00:00",
+      "retrieved_at": "2026-12-05T22:21:29.334582+00:00",
       "status": "AVAILABLE",
       "sha256": "561d1135bcf91222e3a09b008c13e2225a040c3ec92ead3a769df586e4dc76fd"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/21/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:09.564899+00:00",
+      "retrieved_at": "2026-12-05T22:21:29.656745+00:00",
       "status": "AVAILABLE",
       "sha256": "e28f220a63d05b4aff7f54ea81dd01f3dc2595fb550845908c71b40327a97a4c"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/22/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:10.163764+00:00",
+      "retrieved_at": "2026-12-05T22:21:30.004614+00:00",
       "status": "AVAILABLE",
       "sha256": "f14640b8aa5b3fa0b709c97e304a453d7f13af19ec70aaadecc6186542d2df50"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/15/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:10.769093+00:00",
+      "retrieved_at": "2026-12-05T22:21:30.376194+00:00",
       "status": "AVAILABLE",
       "sha256": "5d9b3313e141040bacd1f5e68569761da73951bc75e297a8a830375c46921ae2"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/1/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:12.606306+00:00",
+      "retrieved_at": "2026-12-05T22:21:31.906235+00:00",
       "status": "AVAILABLE",
       "sha256": "392b932061ff38c748797cbb0c9fcc840d3d224ec48736b864d20bab4eeadde2"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/1/qualifying/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:13.206559+00:00",
+      "retrieved_at": "2026-12-05T22:21:32.431722+00:00",
       "status": "AVAILABLE",
       "sha256": "1e92af0dda33ae305b61f2b20e1930bf28ef0376462da621421c244b56179916"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/2/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:13.802808+00:00",
+      "retrieved_at": "2026-12-05T22:21:32.965428+00:00",
       "status": "AVAILABLE",
       "sha256": "87cc8cd5ff037bd321ae28fcff7c04b4576cc6867904af0153dd49971ce8e08d"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/2/qualifying/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:14.433743+00:00",
+      "retrieved_at": "2026-12-05T22:21:33.454989+00:00",
       "status": "AVAILABLE",
       "sha256": "3665274ca67977c4a4cc5e864669294f7d457d0aaa6c24ecaf817de440be3228"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/3/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:15.038708+00:00",
+      "retrieved_at": "2026-12-05T22:21:33.972117+00:00",
       "status": "AVAILABLE",
       "sha256": "a73b1695b2deb8301ed67e5e1cf9d452cc7f3930b410ac0f01d64a8e9af67ae4"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/3/qualifying/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:15.662043+00:00",
+      "retrieved_at": "2026-12-05T22:21:34.463943+00:00",
       "status": "AVAILABLE",
       "sha256": "cc0627d14cfa2f337499e5edc126d8e3abab970c56fced134862480976ad0607"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/4/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:16.254759+00:00",
+      "retrieved_at": "2026-12-05T22:21:34.975666+00:00",
       "status": "AVAILABLE",
       "sha256": "672edc7e2cd2343b84d672ef0258706f47e5385bba1206f15496b6db462cef4d"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/4/qualifying/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:17.051497+00:00",
+      "retrieved_at": "2026-12-05T22:21:35.647898+00:00",
       "status": "AVAILABLE",
       "sha256": "c077d360622ca50a1b2adf7bba35783b2c3ce7ab165ba28ab7daabf6f3a50891"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/5/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:17.653604+00:00",
+      "retrieved_at": "2026-12-05T22:21:36.157356+00:00",
       "status": "AVAILABLE",
       "sha256": "1a9e39e374eea55c3059704eb43010d0593534b25583e717d1293a6122fca26e"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/5/qualifying/?limit=100",
+      "retrieved_at": "2026-12-05T22:21:36.694144+00:00",
+      "status": "AVAILABLE",
+      "sha256": "6521f908da06833e3f2ad26eb4f19a2963d16991be2a9dabcd27ae9e4a8d0f95"
+    },
+    {
+      "url": "https://api.jolpi.ca/ergast/f1/2026/6/results/?limit=100",
       "retrieved_at": null,
       "status": "UNAVAILABLE"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/19/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:08.344588+00:00",
+      "retrieved_at": "2026-12-05T22:21:28.971185+00:00",
       "status": "CACHED",
       "sha256": "e667dd407e36f1fe1b8c963ff968490efa25f0d73c1d6eb2c04dcd26f217b031"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/21/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:09.564899+00:00",
+      "retrieved_at": "2026-12-05T22:21:29.656745+00:00",
       "status": "CACHED",
       "sha256": "e28f220a63d05b4aff7f54ea81dd01f3dc2595fb550845908c71b40327a97a4c"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/21/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:09.564899+00:00",
+      "retrieved_at": "2026-12-05T22:21:29.656745+00:00",
       "status": "CACHED",
       "sha256": "e28f220a63d05b4aff7f54ea81dd01f3dc2595fb550845908c71b40327a97a4c"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/22/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:10.163764+00:00",
+      "retrieved_at": "2026-12-05T22:21:30.004614+00:00",
       "status": "CACHED",
       "sha256": "f14640b8aa5b3fa0b709c97e304a453d7f13af19ec70aaadecc6186542d2df50"
     },
     {
       "url": "https://api.jolpi.ca/ergast/f1/2026/19/results/?limit=100",
-      "retrieved_at": "2026-12-05T14:29:08.344588+00:00",
+      "retrieved_at": "2026-12-05T22:21:28.971185+00:00",
       "status": "CACHED",
       "sha256": "e667dd407e36f1fe1b8c963ff968490efa25f0d73c1d6eb2c04dcd26f217b031"
     }
@@ -21327,9 +22490,7 @@
       }
     ]
   },
-  "warnings": [
-    "Prediction unavailable: qualifying classification has not been published."
-  ],
+  "warnings": [],
   "model": {
     "version": "qualifying-order-v1",
     "feature_version": "qualifying-position-v1",
