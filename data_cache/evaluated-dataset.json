@@ -4708,9 +4708,9 @@
           "q3": null
         },
         {
-          "driver_id": "norris",
-          "name": "Lando Norris",
-          "team": "McLaren",
+          "driver_id": "russell",
+          "name": "George Russell",
+          "team": "Mercedes",
           "position": 4,
           "status": "Finished",
           "points": "12",
@@ -4719,9 +4719,9 @@
           "q3": null
         },
         {
-          "driver_id": "russell",
-          "name": "George Russell",
-          "team": "Mercedes",
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "team": "McLaren",
           "position": 5,
           "status": "Finished",
           "points": "10",
@@ -4918,20 +4918,20 @@
         }
       ],
       "metrics": {
-        "mae": 2.727272727272727,
-        "rmse": 3.884701930767545,
-        "spearman": 0.8125352907961604,
+        "mae": 2.6363636363636362,
+        "rmse": 3.8376128944009875,
+        "spearman": 0.8170525127046866,
         "winner_hit": 0,
         "winner_top3": 0,
         "drivers": 22
       },
       "result_source": {
         "url": "https://api.jolpi.ca/ergast/f1/2026/23/results/?limit=100",
-        "retrieved_at": "2026-12-06T21:56:41.188441+00:00",
+        "retrieved_at": "2026-12-07T03:35:04.677413+00:00",
         "status": "AVAILABLE",
-        "sha256": "58b314ec53718c3d2688ce218834182601d00d195d8dd2c4e65733c0ef7e66ee"
+        "sha256": "d133e39bce4abb5a9e86dc312f400e8e29445f6020ff138517143be958b71b70"
       },
-      "evaluation_id": "25dea3f71c141e346f2ac12638be3e91b5d45f35e5228c80e959901be72b07ed"
+      "evaluation_id": "978d06b6471d4850fe6851b10e22a8322c7291900320f882d0ecd7b4655ba121"
     }
   ]
 }
